@@ -1,20 +1,20 @@
 {
-  "version": "0.2.1",
-  "url": "https://github.com/touchyou04/RayConnect-releases/releases/download/android-v0.2.1/RayConnect-0.2.1-universal.apk",
-  "sha256": "67e348e9981409c7cd59e0444ee358dfd43a34dfa96ca9b0a323d86205686147",
-  "notes": "Отчёты о пинге помогают быстрее находить неработающие серверы; кнопка «Поддержка» не наезжает на заголовок",
+  "version": "0.2.2",
+  "url": "https://github.com/touchyou04/RayConnect-releases/releases/download/android-v0.2.2/RayConnect-0.2.2-universal.apk",
+  "sha256": "7432129bb5dd00a4485fac21a08a59cd5af06f2bb9554dce03601fcbce7fdc40",
+  "notes": "Обновление скачивается и с VPN, и без него, а при обрыве продолжается с того же места",
   "abis": {
     "arm64-v8a": {
-      "url": "https://github.com/touchyou04/RayConnect-releases/releases/download/android-v0.2.1/RayConnect-0.2.1-arm64-v8a.apk",
-      "sha256": "e350f587749b4f3b9415fc874aa5f1667153b1439944cc81a4668cbcfbbc1868"
+      "url": "https://github.com/touchyou04/RayConnect-releases/releases/download/android-v0.2.2/RayConnect-0.2.2-arm64-v8a.apk",
+      "sha256": "0b5af7e1c3bf0b2e97116cf4f0f1ec1f9b3650b6eeb6d803be01333cc9564249"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/touchyou04/RayConnect-releases/releases/download/android-v0.2.1/RayConnect-0.2.1-armeabi-v7a.apk",
-      "sha256": "570f7e54cecaaaec8de1dda6e1d3ee37912f59ad9f3d5e131aae07561b0ff107"
+      "url": "https://github.com/touchyou04/RayConnect-releases/releases/download/android-v0.2.2/RayConnect-0.2.2-armeabi-v7a.apk",
+      "sha256": "d46f5d032bede2e52ec8c246b20e725c8b3b024dffaf76a47b48ceac2d330382"
     },
     "x86_64": {
-      "url": "https://github.com/touchyou04/RayConnect-releases/releases/download/android-v0.2.1/RayConnect-0.2.1-x86_64.apk",
-      "sha256": "c70f0bde1e79d74fe070dca7719c720fbc107dd3955c1dc7c3d6d91eab6b5692"
+      "url": "https://github.com/touchyou04/RayConnect-releases/releases/download/android-v0.2.2/RayConnect-0.2.2-x86_64.apk",
+      "sha256": "5afc4c969f22f7e7ecc1be263b1bc044b1dc2ec07e59b7e9c69f5c04ce09dca7"
     }
   }
 }
